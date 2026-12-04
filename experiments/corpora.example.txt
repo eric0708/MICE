@@ -1,0 +1,10 @@
+# One corpus per line: NAME TRAIN_JSON TEST_JSON
+# Relative paths resolve against the directory of this file.
+# Copy this file, point the paths at the data_prep/ output directory,
+# and pass it to the launchers (CORPORA_FILE=...) and scripts (--corpora-file ...).
+calms21         data/calms21_train.json         data/calms21_test.json
+crim13          data/crim13_train.json          data/crim13_test.json
+adaptablesnail  data/adaptablesnail_train.json  data/adaptablesnail_test.json
+niftygoldfinch  data/niftygoldfinch_train.json  data/niftygoldfinch_test.json
+mouse_lockbox   data/mouse_lockbox_train.json   data/mouse_lockbox_test.json
+mabe22_goodkp_seg  data/mabe22_goodkp_seg_train.json  data/mabe22_goodkp_seg_test.json

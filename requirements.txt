@@ -1,0 +1,25 @@
+# Core -- MICE pretraining needs nothing beyond these two.
+torch>=2.0
+numpy>=1.24
+
+# Metrics for the in-training probe and evaluate.py.
+scikit-learn>=1.2
+
+# Figures, GIFs and the confusion-matrix helpers.
+matplotlib>=3.6
+seaborn>=0.12
+imageio>=2.25
+
+# Progress bars; pandas is used by a few helpers in utils/utils.py.
+tqdm>=4.64
+pandas>=1.5
+
+# --- optional -----------------------------------------------------------------
+# wandb        metric logging; imported lazily, so it is only needed with --wandb
+# transformers ALBERT backbone of model/model.py's MouseFoundationModel, i.e.
+#              only the multiscale ablation (evaluate.py --multiscale-ckpt).
+#              Imported lazily; the MICE encoders do not need it.
+# bams         github.com/nerdslab/bams -- ONLY for the single-corpus legacy
+#              path (--dataset calms21 / mabe). MICE multi-corpus pretraining
+#              (--dataset multi) does not import it.
+#                pip install git+https://github.com/nerdslab/bams.git

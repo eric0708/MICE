@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+
+# runs, checkpoints, logs
+runs/
+out/
+outputs/
+*.pt
+*.pth
+*.ckpt
+!weights/*.pt
+wandb/
+logs/
+*.log
+fprobe_history.jsonl
+
+# corpora (built locally by data_prep/)
+data/
+parsed/
+parsed_lockbox/
+task1_classic_classification/
+*.json.gz
+!data_prep/mabe22_full_data/*.json.gz
+*.npz
+
+# generated artefacts
+figures/
+*.gif
+*.png
+!docs/**/*.png
+
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
