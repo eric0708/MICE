@@ -269,6 +269,9 @@ python tools/validate_mice_json.py --json <out>/mabe22_goodkp_seg_train.json --d
   window caches. The official MABe22 keypoints are a different tracking, so
   this corpus cannot be rebuilt from the public MABe22 download; the two JSON
   files are therefore distributed with this repository.
+* **Pose and licence:** the pose was re-estimated by Weihan Li. It is
+  distributed separately from the MIT-licensed code, under CC BY-NC-SA, the
+  license of MABe22 (see `mabe22_full_data/README.md`).
 * **Bundled copy:** `mabe22_full_data/mabe22_full_{train,test}.json.gz`
   (gzip-compressed, byte-identical after decompression; checked by
   `check_checksums.py`). `prepare_all.sh` unpacks them when no window cache is

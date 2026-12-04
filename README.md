@@ -357,4 +357,6 @@ register_corpus("mine", "mine_train.json", "mine_test.json")
 }
 ```
 
-Code is released under the MIT licence (`LICENSE`).
+The code is released under the MIT License (`LICENSE`). The re-estimated
+Mouse Triplet pose in `data_prep/mabe22_full_data/` is distributed separately
+under CC BY-NC-SA, the license of MABe22.
