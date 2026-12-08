@@ -1,5 +1,7 @@
 # MICE: Multi-animal Interaction Context Encoder
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.11644-b31b1b.svg)](https://arxiv.org/abs/2611.11644)
+
 A hierarchical self-supervised foundation model for mouse behavior from pose.
 
 MICE pretrains jointly on six mouse-pose corpora (one to four mice, 7 to 27
@@ -18,8 +20,9 @@ stages:
   animals, so one checkpoint serves any number of mice. Trained with pairwise
   HoA and pairwise-distance losses.
 
-Paper: *MICE: Multi-animal Interaction Context Encoder — A Hierarchical
-Foundation Model for Mouse Behavior*, NeurIPS 2026.
+Paper: [*MICE: Multi-animal Interaction Context Encoder — A Hierarchical
+Foundation Model for Mouse Behavior*](https://arxiv.org/abs/2611.11644),
+NeurIPS 2026 ([PDF](https://arxiv.org/pdf/2611.11644)).
 
 ---
 
@@ -62,7 +65,7 @@ MICE/
 ## Installation
 
 ```bash
-git clone <this repository> MICE && cd MICE
+git clone https://github.com/eric0708/MICE.git && cd MICE
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
@@ -353,7 +356,8 @@ register_corpus("mine", "mine_train.json", "mine_test.json")
   title     = {{MICE}: Multi-animal Interaction Context Encoder --- A Hierarchical Foundation Model for Mouse Behavior},
   author    = {Su, Yen-Shuo and Li, Weihan and Wu, Anqi},
   booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.11644}
 }
 ```
 
